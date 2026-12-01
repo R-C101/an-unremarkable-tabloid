@@ -452,7 +452,11 @@ If you like it, a ⭐ on the repo helps other reMarkable owners find it.
 
 ## Credits and license
 
-MIT, see [LICENSE](LICENSE). The fonts are Fraunces and Inter (SIL Open Font License). Weather and air quality data
+MIT, see [LICENSE](LICENSE), with one exception: the reMarkable 2 display program
+(`unremarkable/bin/tabloid-show-rm2-armv7`) is **GPL-3.0**, because it's built with the swtcon driver from
+[timower/rM2-stuff](https://github.com/timower/rM2-stuff). Its full source and build script are in [device/rm2](device/rm2),
+and the licence text is in [unremarkable/bin/LICENSE-GPL-3.0.txt](unremarkable/bin/LICENSE-GPL-3.0.txt). It runs as a
+separate program on the tablet; the rest of the project stays MIT. The fonts are Fraunces and Inter (SIL Open Font License). Weather and air quality data
 come from [Open-Meteo](https://open-meteo.com) (CC BY 4.0), station AQI from the [World Air Quality Index project](https://aqicn.org),
 and sports from ESPN's public feed (unofficial; it could change without notice). This is a community project and is not
 affiliated with reMarkable AS, TickTick or ESPN.

@@ -24,7 +24,7 @@ If xochitl is still running it refuses to start and leaves the screen alone.
 | `stb_image.h`, PNG/JPEG decoder | [nothings/stb](https://github.com/nothings/stb), pinned commit | public domain / MIT |
 
 **Licence note.** swtcon is GPL-3.0, so the combined binary `unremarkable/bin/tabloid-show-rm2-armv7` is
-GPL-3.0, unlike the rest of this MIT project. Its complete source is `main.cpp` plus the two pinned sources that
+GPL-3.0, unlike the rest of this MIT project (licence text: `unremarkable/bin/LICENSE-GPL-3.0.txt`). Its complete source is `main.cpp` plus the two pinned sources that
 `build.sh` downloads, and `build.sh` is the build recipe. The Python package only uploads and runs the binary as
 a separate program.
 

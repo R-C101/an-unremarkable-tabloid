@@ -19,3 +19,12 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Exception: unremarkable/bin/tabloid-show-rm2-armv7 (the reMarkable 2 display
+program) is licensed under the GNU General Public License v3.0, because it is
+built with swtcon from https://github.com/timower/rM2-stuff (GPL-3.0). Its
+complete source and build script are in device/rm2/, and the licence text is in
+unremarkable/bin/LICENSE-GPL-3.0.txt. Everything else in this repository is
+under the MIT License above.
